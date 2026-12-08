@@ -6,6 +6,12 @@ Il sito era archiviato in `web.tiscali.it/maffeis/`; il suo HTML cita anche `web
 
 Il sito è pubblicato su [GitHub Pages](https://lesbass.github.io/maffeis-home-page/).
 
+## Il mio primo sito
+
+L’ho costruito a mano con Dreamweaver, pezzo per pezzo. Tutta la grafica l’avevo creata io apposta. Ci avevo messo il meglio dei siti che frequentavo all’epoca e che mi facevano sentire un po’ un hacker.
+
+Non ha mai avuto davvero traffico, ma ci tengo a conservarlo perché mi ricorda da dove sono partito.
+
 ## Come aprirlo
 
 Apri [www/index.html](www/index.html) oppure avvia il server dalla radice del repository.
