@@ -1,0 +1,8 @@
+A:link { TEXT-DECORATION: none } A:visited { TEXT-DECORATION: none } A:hover { 
+COLOR: #ffff00; background:#0066cc; TEXT-DECORATION: none } STRONG { FONT-SIZE: 
+10px; FONT-STYLE: normal; FONT-FAMILY: verdana, arial } CODE { FONT-SIZE: 13px; 
+FONT-STYLE: normal; FONT-FAMILY: verdana, arial } 
+body {
+  width: 1024px;
+  margin: 0 auto;
+}
