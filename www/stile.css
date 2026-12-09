@@ -6,3 +6,26 @@ body {
   width: 1024px;
   margin: 0 auto;
 }
+
+table[background="left1.jpg"],
+td[background="top.jpg"] > table {
+  table-layout: fixed;
+}
+
+table[background="left1.jpg"] > tbody > tr:first-child > td:first-child {
+  width: 113px;
+}
+
+/* Match the table columns to the original header image slices. */
+table[background="left1.jpg"] > tbody > tr:first-child > td + td,
+td[background="top.jpg"] > table > tbody > tr > td {
+  width: auto;
+}
+
+td[background="top.jpg"] > table > tbody > tr > td:first-child {
+  width: 107px;
+}
+
+td[background="top.jpg"] > table > tbody > tr > td:last-child {
+  width: 73px;
+}
